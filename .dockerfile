@@ -1,10 +1,13 @@
-FROM ubuntu
- 
-RUN apt install -y python3 python3-pip
+FROM --platform=linux/arm64 python:3.11-slim
 
-COPY requirements.txt /opt/j_project/requirements.txt
-RUN cd /opt/j_project
-RUN pip install -r requirements.txt
+WORKDIR /opt/j_project
 
-ENTRYPOINT j_project=/opt/j_project/main.py 
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY main.py api.py max.py service.py storage.py .
+
+COPY . .
+
+ENTRYPOINT ["python", "main.py"]
 
