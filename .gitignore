@@ -6,3 +6,6 @@ codex.md
 migrate.py
 __pycache__/
 .vscode/
+read_docx.py
+rebuild_db.py
+update_menu.py
