@@ -6,10 +6,8 @@ Dockerfile
 README.md
 __pycache__
 *.pyc
-.env
 test.py
 thinking.txt
-.db
 codex.md
 migrate.py
 __pycache__/
