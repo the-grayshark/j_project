@@ -1,0 +1,4 @@
+main:
+  image: j_project
+  ports: 
+  -    8000:80
