@@ -1,4 +1,5 @@
-main:
-  image: j_project
-  ports: 
-  -    8000:80
+services:
+  main:
+    build: .
+    ports:
+      - "8000:80"
